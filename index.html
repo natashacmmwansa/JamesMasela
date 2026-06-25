@@ -1,0 +1,119 @@
+
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Jost:wght@100;200;300&display=swap');
+  .gc-wrap { background: #0d0709; min-height: 100vh; padding: 0; font-family: 'Jost', sans-serif; }
+  .gc-hero { position: relative; width: 100%; height: 320px; background: linear-gradient(160deg, #180a0d 0%, #0d0709 50%, #0a070d 100%); overflow: hidden; display: flex; align-items: flex-end; justify-content: flex-start; }
+  .gc-hero-text { position: relative; z-index: 2; padding: 48px 56px; }
+  .gc-eyebrow { font-family: 'Jost', sans-serif; font-weight: 100; font-size: 9px; letter-spacing: 0.45em; text-transform: uppercase; color: rgba(196,82,110,0.7); margin-bottom: 14px; }
+  .gc-podcast-name { font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: 42px; line-height: 1.1; color: rgba(240,215,220,0.92); letter-spacing: 0.02em; }
+  .gc-podcast-name em { font-style: italic; color: rgba(196,82,110,0.88); }
+  .gc-divider { width: 40px; height: 0.5px; background: rgba(196,82,110,0.35); margin: 32px 56px; }
+  .gc-body { padding: 0 56px; }
+  .gc-salutation { font-family: 'Jost', sans-serif; font-weight: 200; font-size: 11px; letter-spacing: 0.25em; text-transform: uppercase; color: rgba(196,82,110,0.6); margin-bottom: 20px; }
+  .gc-copy { font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: 20px; line-height: 1.75; color: rgba(230,210,215,0.85); margin-bottom: 12px; }
+  .gc-copy em { font-style: italic; color: rgba(240,220,225,0.95); }
+  .gc-copy strong { font-weight: 400; color: rgba(196,82,110,0.9); }
+  .gc-details { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; margin: 36px 56px; border: 0.5px solid rgba(196,82,110,0.12); background: rgba(196,82,110,0.08); }
+  .gc-detail { padding: 20px 24px; background: #0d0709; }
+  .gc-detail-label { font-family: 'Jost', sans-serif; font-weight: 100; font-size: 8px; letter-spacing: 0.4em; text-transform: uppercase; color: rgba(196,82,110,0.5); margin-bottom: 8px; }
+  .gc-detail-value { font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: 17px; color: rgba(240,215,220,0.88); }
+  .gc-notice { margin: 0 56px 20px; border: 0.5px solid rgba(196,82,110,0.14); background: rgba(196,82,110,0.04); padding: 16px 22px; display: flex; align-items: flex-start; gap: 14px; }
+  .gc-dot { margin-top: 6px; width: 5px; height: 5px; border-radius: 50%; background: rgba(196,82,110,0.5); flex-shrink: 0; }
+  .gc-notice-label { font-family: 'Jost', sans-serif; font-weight: 200; font-size: 9px; letter-spacing: 0.3em; text-transform: uppercase; color: rgba(196,82,110,0.6); margin-bottom: 6px; }
+  .gc-notice-text { font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 300; font-size: 15px; line-height: 1.6; color: rgba(225,200,210,0.82); }
+  .gc-footer { border-top: 0.5px solid rgba(196,82,110,0.1); padding: 28px 56px; display: flex; justify-content: space-between; align-items: center; margin-top: 8px; }
+  .gc-sig { font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 300; font-size: 16px; color: rgba(196,82,110,0.7); }
+  .gc-mark { width: 6px; height: 6px; border-radius: 50%; background: rgba(196,82,110,0.3); }
+</style>
+<div class="gc-wrap">
+  <div class="gc-hero">
+    <svg style="position:absolute;top:0;left:0;width:100%;height:100%;" viewBox="0 0 700 320" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+      <!-- Open book motif -->
+      <!-- Left page -->
+      <path d="M 290 80 Q 310 75 320 160 Q 310 245 290 240 L 220 250 Q 200 248 198 160 Q 200 72 220 70 Z" fill="rgba(196,82,110,0.04)" stroke="rgba(196,82,110,0.10)" stroke-width="0.5"/>
+      <!-- Right page -->
+      <path d="M 350 80 Q 330 75 320 160 Q 330 245 350 240 L 420 250 Q 440 248 442 160 Q 440 72 420 70 Z" fill="rgba(196,82,110,0.04)" stroke="rgba(196,82,110,0.10)" stroke-width="0.5"/>
+      <!-- Spine -->
+      <line x1="320" y1="75" x2="320" y2="245" stroke="rgba(196,82,110,0.18)" stroke-width="0.8"/>
+      <!-- Text lines on left page -->
+      <line x1="215" y1="110" x2="310" y2="108" stroke="rgba(196,82,110,0.08)" stroke-width="0.5"/>
+      <line x1="213" y1="125" x2="308" y2="123" stroke="rgba(196,82,110,0.07)" stroke-width="0.5"/>
+      <line x1="211" y1="140" x2="306" y2="138" stroke="rgba(196,82,110,0.06)" stroke-width="0.5"/>
+      <line x1="210" y1="155" x2="305" y2="153" stroke="rgba(196,82,110,0.06)" stroke-width="0.5"/>
+      <line x1="210" y1="170" x2="305" y2="168" stroke="rgba(196,82,110,0.05)" stroke-width="0.5"/>
+      <line x1="211" y1="185" x2="306" y2="183" stroke="rgba(196,82,110,0.05)" stroke-width="0.5"/>
+      <line x1="213" y1="200" x2="308" y2="198" stroke="rgba(196,82,110,0.04)" stroke-width="0.5"/>
+      <!-- Text lines on right page -->
+      <line x1="330" y1="110" x2="425" y2="108" stroke="rgba(196,82,110,0.08)" stroke-width="0.5"/>
+      <line x1="332" y1="125" x2="427" y2="123" stroke="rgba(196,82,110,0.07)" stroke-width="0.5"/>
+      <line x1="334" y1="140" x2="429" y2="138" stroke="rgba(196,82,110,0.06)" stroke-width="0.5"/>
+      <line x1="335" y1="155" x2="430" y2="153" stroke="rgba(196,82,110,0.06)" stroke-width="0.5"/>
+      <line x1="335" y1="170" x2="430" y2="168" stroke="rgba(196,82,110,0.05)" stroke-width="0.5"/>
+      <line x1="334" y1="185" x2="429" y2="183" stroke="rgba(196,82,110,0.05)" stroke-width="0.5"/>
+      <line x1="332" y1="200" x2="427" y2="198" stroke="rgba(196,82,110,0.04)" stroke-width="0.5"/>
+      <!-- Ambient glow behind book -->
+      <ellipse cx="320" cy="160" rx="130" ry="90" fill="rgba(196,82,110,0.04)"/>
+      <!-- Shadow below book -->
+      <ellipse cx="320" cy="255" rx="100" ry="8" fill="rgba(0,0,0,0.3)"/>
+      <!-- Subtle grid background -->
+      <line x1="0" y1="60" x2="700" y2="60" stroke="rgba(196,82,110,0.02)" stroke-width="0.5"/>
+      <line x1="0" y1="280" x2="700" y2="280" stroke="rgba(196,82,110,0.02)" stroke-width="0.5"/>
+      <line x1="130" y1="0" x2="130" y2="320" stroke="rgba(196,82,110,0.02)" stroke-width="0.5"/>
+      <line x1="570" y1="0" x2="570" y2="320" stroke="rgba(196,82,110,0.02)" stroke-width="0.5"/>
+    </svg>
+    <div class="gc-hero-text">
+      <div class="gc-eyebrow">Goosebump Conversations · Guest Invitation</div>
+      <div class="gc-podcast-name">The Voice<br/><em>Between the Pages</em></div>
+    </div>
+  </div>
+
+  <div class="gc-divider"></div>
+
+  <div class="gc-body">
+    <div class="gc-salutation">Dear Mr. James Kayata Masela</div>
+
+    <p class="gc-copy">
+      You wrote the book that many of us needed but never had. <em>What I Wish I Knew as an African Child</em> — a survival guide to breaking cultural traps and levelling up — speaks directly to the generation caught between two worlds: the traditions that shaped us and the future we are daring to build.
+    </p>
+
+    <p class="gc-copy">
+      From Chingola to Moscow, from medical student to published author and president of <strong>ZAMSOW</strong> — your journey is one of quiet but extraordinary transformation. You have not just written about breaking cultural traps; you have lived it. And in doing so, you have created a space for thousands of young Africans to feel <em>seen, understood, and free to grow</em>.
+    </p>
+
+    <p class="gc-copy">
+      <strong>Goosebump Conversations</strong> was built for exactly this kind of depth. Not an interview about your book, but a real conversation about the human being who wrote it — the doubts, the turning points, the cultural tensions you have personally navigated, and the wisdom you carry. I would be deeply honoured to sit with you and explore all of it.
+    </p>
+  </div>
+
+  <div class="gc-details">
+    <div class="gc-detail">
+      <div class="gc-detail-label">Date of Recording</div>
+      <div class="gc-detail-value">July 18th · 22:30</div>
+    </div>
+    <div class="gc-detail">
+      <div class="gc-detail-label">Location</div>
+      <div class="gc-detail-value" style="font-size:14px;color:rgba(196,82,110,0.6);font-style:italic;font-family:'Cormorant Garamond',serif;">To be communicated closer to the date</div>
+    </div>
+  </div>
+
+  <div class="gc-notice">
+    <div class="gc-dot"></div>
+    <div>
+      <div class="gc-notice-label">Confidential</div>
+      <div class="gc-notice-text">This invitation is kindly requested to remain strictly between us until the official premiere of Goosebump Conversations.</div>
+    </div>
+  </div>
+
+  <div class="gc-notice" style="margin: 0 56px 40px;">
+    <div class="gc-dot" style="background:rgba(196,82,110,0.35);"></div>
+    <div>
+      <div class="gc-notice-label">Distribution</div>
+      <div class="gc-notice-text">The conversation will be video recorded and published on our official website, YouTube, X, Instagram, Facebook, and TikTok.</div>
+    </div>
+  </div>
+
+  <div class="gc-footer">
+    <div class="gc-sig">With warm regards, Natasha</div>
+    <div class="gc-mark"></div>
+  </div>
+</div>
